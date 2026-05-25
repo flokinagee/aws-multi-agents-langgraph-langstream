@@ -1,0 +1,3 @@
+Past incident APAC-014:
+- Slow checkout caused by cache invalidation bug.
+- Fix was to increase cache TTL and redeploy.

@@ -1,0 +1,5 @@
+Checkout latency spike:
+- Check application CPU and memory.
+- Check database connection pool saturation.
+- Check recent deployments.
+- Roll back the last release if the issue started after deploy.
